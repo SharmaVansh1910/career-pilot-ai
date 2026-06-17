@@ -112,11 +112,14 @@ cd career-pilot-ai
 pip install -r requirements.txt
 streamlit run ui/app.py
 
+---
+
 ## 🔐 Environment Variables
 Create a `.env` file in the root directory:
 ```env
 GEMINI_API_KEY=your_api_key_here
 
+---
 
 ## 💡 Why This Project is Special
 - 🧠 Built using a **real Agent-based AI architecture (LangGraph)** instead of simple prompt-response LLM calls  
@@ -125,8 +128,10 @@ GEMINI_API_KEY=your_api_key_here
 - 📊 Produces **structured and explainable outputs** (score, skills, recommendations) instead of raw text  
 - 🧩 Fully **modular agent design**, where each AI agent has a specific responsibility  
 - 🚀 Designed with a **production-style workflow**, making it scalable and extensible for real-world use cases  
-- 🧠 Demonstrates practical use of **stateful AI systems (TypedDict + LangGraph state management)**  
+- 🧠 Demonstrates practical use of **stateful AI systems (TypedDict + LangGraph state management)** 
 > This is not just a chatbot — it is a complete **AI decision-making pipeline system**.
+
+---
 
 ## ⚙️ Real Agent-Based AI Pipeline
 This project is built using a **true multi-agent AI system** powered by LangGraph.
@@ -138,9 +143,13 @@ Instead of a single LLM call, the system uses multiple specialized agents workin
 - 🎤 **Interview Agent** → Generates role-specific interview questions with tips  
 - ✉️ **Cover Letter Agent** → Creates a personalized, job-specific cover letter  
 
+---
+
 ### 🔁 Workflow Execution
 All agents are connected using a **LangGraph state-driven pipeline**, where output of one agent becomes input for the next:
 Resume → JD → Match Score → Skill Gap → Interview Prep → Cover Letter
+
+---
 
 ### 🧠 Key Idea
 Each agent is responsible for a **single focused task**, making the system:
@@ -149,6 +158,8 @@ Each agent is responsible for a **single focused task**, making the system:
 - Easier to debug and extend  
 - Closely aligned with real-world AI workflow design  
 > This architecture mimics how a real AI-powered career assistant or recruiter system would operate in production.
+
+---
 
 ## 🚀 Future Improvements
 - 📄 Add **PDF Report Generator** for complete downloadable analysis (ATS score + skills + feedback)  
@@ -161,6 +172,7 @@ Each agent is responsible for a **single focused task**, making the system:
 - 🤝 Add integrations with **LinkedIn / job portals for direct applications**  
 - ⚡ Optimize pipeline for **faster agent execution and caching of results**
 
+---
 
 ## 👨‍💻 Author
 **Vansh Sharma**  
@@ -169,6 +181,8 @@ Each agent is responsible for a **single focused task**, making the system:
 - 💡 Focused on LangGraph, LLM applications, and production-ready AI tools  
 - 🔗 GitHub: https://github.com/SharmaVansh1910  
 > “I enjoy turning complex AI systems into simple, usable products.”
+
+---
 
 ## ⭐ Support
 If you like this project, please support it:
